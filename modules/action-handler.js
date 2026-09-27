@@ -167,7 +167,12 @@ Hooks.once('tokenActionHudCoreApiReady', async (coreModule) => {
 
             // Filter equipment item types to only those that are relevant
             const equipmentTypes = ['weapon', 'shield', 'consumable'];
-            const equipmentItems = new Map([...this.items].filter(item => equipmentTypes.includes(item[1].type)));
+            const equipmentItems = new Map([...this.items].filter(item => {
+                if( !equipmentTypes.includes(item[1].type)) return false;
+                if(!item[1].system.equipped) return false;
+                return true;
+
+            }));
 
             // Create the Map for the equipment
             const equipmentMap = new Map();
