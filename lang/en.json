@@ -1,5 +1,13 @@
 {
   "tokenActionHud": {
+    "sfrpg": {
+      "settings": {
+        "hudLeftPosition": {
+          "hint": "Horizontal HUD position in pixels from the left edge of the window. Increase this value to clear the Scenes toolbar.",
+          "name": "HUD Left Position"
+        }
+      }
+    },
     "pf2e": {
       "attribute": "Attribute",
       "attributes": "Attributes",
